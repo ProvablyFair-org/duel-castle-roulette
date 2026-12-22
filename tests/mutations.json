@@ -143,7 +143,7 @@
   "repin": [
    {
     "file": "src/operator-verifier.ts",
-    "find": "8f70dc50f25e6919b68b3fa19bf3c9760439d8c283797ca363721e42a403c137",
+    "find": "d2acad1408103083b917bca3b034841df4323dd3cf4634cd3e7180a787b4d8e2",
     "hashOf": "verifier-parity/operator/run-operator-verifier.cjs"
    }
   ]

@@ -1,6 +1,6 @@
 # Duel Castle Roulette — Consolidated Audit Overview
 
-**Audit ID:** PF-2026-DL07 · **Auditor:** ProvablyFair.org · **Release:** `v1.3.1` · **Framework:** 1.1
+**Audit ID:** PF-2026-DL07 · **Auditor:** ProvablyFair.org · **Release:** `v1.3.2` · **Framework:** 1.1
 
 Audit date: April 2026. Dataset of record: **1,350 rounds** captured from `2026-04-22T02:20:49.763Z` to `2026-04-23T02:29:27.407Z`. Original publication: 4 June 2026. Audit report: https://audit.provablyfair.org/casino/duel/games/castle-roulette/overview. This overview consolidates the package documentation as of 4 October 2026. The machine-readable release identity remains in [RELEASE-MANIFEST.json](RELEASE-MANIFEST.json).
 
@@ -456,6 +456,7 @@ The HMAC-SHA256 implementation, the commitment-per-round design, the 100% baseli
 | `v1.2.1` | Errata: adds `.gitattributes` (`* -text`) so a Windows git clone keeps every file byte-identical; no audit content changed. | unchanged |
 | `v1.3.0` | Simulation Pass 2 raised from 1,000 to 10,000 simulated beacon values per revealed seed, derived from the pinned master seed, the framework floor; Step 15 fails below it. Below, "23 October 2026". | unchanged |
 | `v1.3.1` | Wording errata: internal references removed; no change to data, code paths or results. `src/rtp-claim.ts` is the framework rule as it now stands, its 1.2.0 comment reworded (SHA-256 `cf9117d8…a93c`). | unchanged |
+| `v1.3.2` | Wording errata: internal references removed from text the code writes into `outputs/verification-results.json`, which is re-emitted. A comment in our runner `verifier-parity/operator/run-operator-verifier.cjs` is reworded and the runner re-pinned. No figure, step status or verdict changed. | unchanged |
 
 ### v1.1.0 — what changed
 

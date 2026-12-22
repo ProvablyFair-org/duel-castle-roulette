@@ -182,7 +182,7 @@ export const STEP_CLAIMS: Record<number, StepClaims> = {
   19: { claims: [{
     id: 'CASTLE-22', coverage: 'full',
     note: 'added 2026-09-26, informational (a deviation is INFO — reported, never counted, verdict unchanged; profile '
-      + 'policy INFORMATIONAL, Mike 2026-09-29): the 1,350 served wheel positions against the 48-position wheel under '
+      + 'policy INFORMATIONAL, adopted 2026-09-29): the 1,350 served wheel positions against the 48-position wheel under '
       + 'the exact reduction probabilities (uint32 % 48: positions 0–15 carry one extra value of 2^32), χ² df 47, and the win '
       + 'rate of each of the 6 coin tiers against the binomial at the exact tier probability (two-sided exact); 7 tests at '
       + 'Bonferroni 0.01/7. Measured: all 7 above the bound (positions p = 0.865; smallest tier p = 0.252, `two`). INFO probed '
@@ -216,7 +216,7 @@ export const PACKAGE_CHECKS: Array<{ id: string; artifact: string; coverage: Cov
       + '(framework games/castle-roulette/ALGORITHM.md, commit 2dbffe4), by an implementer who never opened Duel\'s code; Duel\'s '
       + 'published Verify-tab code is run as a second check, not used as the source. Through v1.1.0 src/rng.ts was a port of that '
       + 'code and cited 8 of its lines (OPERATOR_SOURCE_CITES); the port and the citation table are gone. Duel\'s Castle Roulette '
-      + 'Verify-tab code, pasted by Paulo from duel.com Verify tab 2026-09-26, is vendored verbatim at '
+      + 'Verify-tab code, pasted by the auditor from duel.com Verify tab 2026-09-26, is vendored verbatim at '
       + 'evidence/verify-tab/duel-verify-tab-castle-roulette-2026-09-26.js (E09, SHA-256 c83dca21…, never edited) and pinned with its '
       + 'runner in src/operator-verifier.ts. The asserts: (1) "unit tests reproduce at least one captured round … against the '
       + 'operator\'s published algorithm" — the Second check block in tests/castle-roulette/CastleRouletteTests.ts EXECUTES the pinned '

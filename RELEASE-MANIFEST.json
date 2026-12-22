@@ -2,7 +2,7 @@
   "auditId": "PF-2026-DL07",
   "game": "castle-roulette",
   "casino": "duel",
-  "release": "v1.3.1",
+  "release": "v1.3.2",
   "framework": "1.1",
   "simulation": {
     "seeding": "pinned",
@@ -36,7 +36,7 @@
     "outputs/drand-api-verification.json": "cd5554cecdc374480053e2262164b8db22313c9f487a2f73d0df1c4a98ff3f10",
     "outputs/simulation-results.json": "99336e4ac229c08b57042aa96f38efc2dd49f8d90f24433fb2547f316a59f193",
     "outputs/rtp-convergence.html": "e5b14d856f95f97cf16a99cc06c55ac116246d1256cc655276a622fa41c44c0f",
-    "outputs/verification-results.json": "d7dd482c7e576eee012853370ca90176c3afedc4ea0e3dc056cc1c8d8ab70df4",
+    "outputs/verification-results.json": "c5dcfa03c40e09e13a45a94ec68c05b62251f8cbb9822ea4ba233ee943daf32f",
     "outputs/rtp-claim-table.json": "d633c433749651e9995526cdd8091bf053695da17c73a037a6a1a19b696446f8"
   },
   "verdict": "PROVABLY FAIR — Full Pass",
@@ -57,7 +57,7 @@
     "stage": "production",
     "qualifier": null
   },
-  "supersedes": "v1.3.0",
+  "supersedes": "v1.3.1",
   "signature": "SHA256:gEujiJm2pRyq7lQsfYQfQ1r97H/J7GdaKHbOW8GtikY",
   "falsifiability": {
     "registry": "tests/mutations.json",

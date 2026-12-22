@@ -42,13 +42,13 @@ export const OPERATOR_VERIFIER_RUNNER = 'verifier-parity/operator/run-operator-v
 /** Package-relative path → SHA-256 of the exact bytes. */
 export const OPERATOR_VERIFIER_PINS: Readonly<Record<string, string>> = Object.freeze({
   'evidence/verify-tab/duel-verify-tab-castle-roulette-2026-09-26.js': 'c83dca216f2d79aee3f8d60fa663528a9b6298a157d0851450c0f31c5de92bc7',
-  'verifier-parity/operator/run-operator-verifier.cjs':                '8f70dc50f25e6919b68b3fa19bf3c9760439d8c283797ca363721e42a403c137',
+  'verifier-parity/operator/run-operator-verifier.cjs':                'd2acad1408103083b917bca3b034841df4323dd3cf4634cd3e7180a787b4d8e2',
 });
 
 export const OPERATOR_VERIFIER_PROVENANCE = Object.freeze({
-  copiedBy: 'Paulo',
+  copiedBy: 'the auditor (ProvablyFair.org)',
   copiedOn: '2026-09-26',
-  from: 'pasted by Paulo from duel.com Verify tab 2026-09-26 (duel.com → Provably Fair → Verify, game Castle Roulette, code panel)',
+  from: 'pasted by the auditor from duel.com Verify tab 2026-09-26 (duel.com → Provably Fair → Verify, game Castle Roulette, code panel)',
   savedAs: OPERATOR_VERIFIER_FILE,
   sha256: 'c83dca216f2d79aee3f8d60fa663528a9b6298a157d0851450c0f31c5de92bc7',
   bytes: 2263,
